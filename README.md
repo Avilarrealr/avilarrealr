@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<picture>
+ <img alt="YOUR-ALT-TEXT" src="https://www.canva.com/design/DAGNqoO4d-4/-VUDBfTGZ3D5Xt0HUKZp9Q/view?utm_content=DAGNqoO4d-4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8c798dea76">
+</picture>

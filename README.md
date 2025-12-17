@@ -56,13 +56,11 @@ Puedes encontrarme y contactarme en:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio%20Villarreal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antoniovillarrealr/)
 
----
-
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=avilarrealr&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avilarrealr&layout=compact&theme=radical&hide_border=true" alt="Lenguajes Principales" />
 </div>
 
 <div align="center">
   <p>Este README es generado y actualizado por mí mismo. ¡Gracias por visitar mi perfil! 🔭</p>
-</div>
+</div> -->
